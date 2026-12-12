@@ -5,12 +5,15 @@ Profile Card Generator is a web application that allows users to create a profil
 ## Screenshots
 
 ### Valid Profile Card
-![Valid profile](screenshots/valid-profile.png)
+
+![Valid profile card](screenshots/valid-profile.png)
 
 ### Invalid Input and Error Message
-![Invalid profile](screenshots/invalid-profile.png)
+
+![Invalid input and error message](screenshots/invalid-profile.png)
 
 ## Built with
+
 - Python
 - Flask
 - HTML
@@ -48,6 +51,7 @@ Open http://127.0.0.1:5000 in your browser.
 | POST | `/profile` | Validates profile details and returns the cleaned profile as JSON. |
 
 ### Validation rules
+
 - Name is required and limited to 60 characters.
 - Bio is required and limited to 280 characters.
 - Image URL is required, limited to 500 characters and must start with `https://`.
